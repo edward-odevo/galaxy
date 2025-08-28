@@ -1,0 +1,6 @@
+do_token        = "your-digital-ocean-api-token-here"
+cluster_name    = "galaxy"
+cluster_region  = "fra1"
+cluster_version = "1.33.1-do.0"
+spaces_access_id  = "DO00H6EQTBDJNGCPDAHA"
+spaces_secret_key = "your-spaces-secret-key"
